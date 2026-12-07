@@ -1,0 +1,9 @@
+# Flash original del proyecto.
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+
+# Se conserva la frecuencia observada en el arranque original: 160 MHz.
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_160=y
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ=160
+
+# Resolucion de tick de FreeRTOS: 1000 Hz -> 1 ms por tick.
+CONFIG_FREERTOS_HZ=1000

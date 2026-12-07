@@ -1,0 +1,33 @@
+# PlatformIO / ESP-IDF
+.pio/
+build/
+managed_components/
+.sdkconfig
+sdkconfig.old
+
+# Python
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Captures and personal data
+capturas/
+*.log
+*.raw
+*.csv
+*.jsonl
+
+# Build / local files
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.a
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
